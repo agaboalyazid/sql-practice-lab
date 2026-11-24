@@ -1,0 +1,16 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local working templates (kept on my machine only)
+templates/
+
+# Video and recording files (they go on YouTube, not GitHub)
+*.mp4
+*.mov
+*.mkv
