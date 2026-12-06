@@ -9,7 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-222222?style=for-the-badge&logo=githubpages&logoColor=white)](https://agaboalyazid.github.io/Portfolio/)
 
 ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-0-success?style=flat-square)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-1-success?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
 
 </div>
@@ -35,7 +35,7 @@ Problems go from **easy → hard**, so you can follow along in order.
 
 | Code | Platform | Problems | Playlist | Status |
 |------|----------|:--------:|----------|--------|
-| `DL` | [DataLemur](datalemur/) | 0 | [▶️ DataLemur SQL Solutions](https://www.youtube.com/playlist?list=PLF6m-A8N54Sw) | 🟢 Active |
+| `DL` | [DataLemur](datalemur/) | 1 | [▶️ DataLemur SQL Solutions](https://www.youtube.com/playlist?list=PLF6m-A8N54Sw) | 🟢 Active |
 | `LC` | LeetCode | — | — | ⏳ Coming soon |
 | `HR` | HackerRank | — | — | ⏳ Coming soon |
 | `SS` | StrataScratch | — | — | ⏳ Coming soon |
@@ -54,7 +54,7 @@ sql-practice-lab/
         └── solution.sql          ← The SQL solution
 ```
 
-Each problem lives in its own folder named `{CODE}-{problem-name}`, for example `DL-001-data-science-jobs`.
+Each problem lives in its own folder named `{CODE}-{problem-name}`, for example `DL-001-histogram-of-tweets`.
 
 ---
 

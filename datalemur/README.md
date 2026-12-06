@@ -26,7 +26,7 @@
 
 | # | Problem | Difficulty | Key Concepts | Video | Solution |
 |---|---------|:----------:|--------------|:-----:|:--------:|
-| DL-001 | [Histogram of Tweets](DL-001-histogram-of-tweets/) | 🟢 Easy | `CTE` · `GROUP BY` · `COUNT` | ⏳ Soon | [SQL](DL-001-histogram-of-tweets/solution.sql) |
+| DL-001 | [Histogram of Tweets](DL-001-histogram-of-tweets/) | 🟢 Easy | `CTE` · `GROUP BY` · `COUNT` · `ORDER BY` | [▶️](https://youtu.be/3LnB3KapSdY) | [SQL](DL-001-histogram-of-tweets/solution.sql) |
 
 <!--
 Copy this row for every new problem:
